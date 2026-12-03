@@ -1,0 +1,6 @@
+{
+  "name": "RM GALLERY",
+  "description": "All-in-one offline-first Android Gallery, File Manager, Archive Manager, and encrypted Biometric Private Vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

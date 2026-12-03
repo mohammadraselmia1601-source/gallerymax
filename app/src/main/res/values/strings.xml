@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RM GALLERY</string>
+    <string name="developer_name">RM</string>
+    <string name="vault_name">RM VAULT</string>
+    <string name="mode_gallery">Gallery</string>
+    <string name="mode_files">Files</string>
+    <string name="nav_photos">Photos</string>
+    <string name="nav_albums">Albums</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_private">Private</string>
+    <string name="storage_permission_title">Media &amp; Storage Access</string>
+    <string name="storage_permission_desc">RM GALLERY needs permission to display your device photos, videos, and files locally. Nothing ever leaves your device.</string>
+    <string name="saf_fallback_desc">You can also browse specific folders using Android\'s zero-permission Storage Access Framework picker.</string>
+</resources>
